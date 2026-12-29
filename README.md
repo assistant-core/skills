@@ -1,6 +1,6 @@
 # Assistant Core skills
 
-An [Agent Skill](https://agentskills.io) that teaches AI apps to manage your [Assistant Core](https://assistantcore.com) assistants through the Assistant Core MCP server: write and edit system prompts, set voice greetings and models, add knowledge, turn tools on or off, and improve answers from end-user feedback.
+An [Agent Skill](https://agentskills.io) that teaches AI apps to manage your [Assistant Core](https://assistantcore.com) assistants through the Assistant Core MCP server: write and edit system prompts, set voice greetings and models, add knowledge, turn tools on or off, check messaging channels, and improve answers from end-user feedback and saved tests.
 
 The MCP server gives the AI app the tools; the skill tells it how Assistant Core uses what it sets. For example, the platform adds format rules for each channel (voice, web widget, messaging) on its own, so a good system prompt leaves them out.
 
